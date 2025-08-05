@@ -6,7 +6,7 @@ export default function Home() {
       <div className="max-w-7xl mx-auto">
         <header className="text-center mb-12">
           <h1 className="text-4xl sm:text-5xl font-bold font-headline tracking-tight text-foreground">
-            ZPR Echo Network
+            ZPR Echo Net
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
             A network traffic simulation between{' '}
